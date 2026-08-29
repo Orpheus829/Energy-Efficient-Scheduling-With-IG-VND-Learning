@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.Python
+
+# Virtual environments (NOTE: this project also used to have a code
+# directory literally named env/ in an earlier version -- that's gone
+# now, this pattern is purely about Python venvs)
+.venv/
+venv/
+env/
+
+# Generated at runtime -- training results, checkpoints, plots, logs,
+# and the brute-force-generated training labels (large, regenerable
+# via ig/generate_labels.py -- not meant to be committed)
+results/
+data/generated/labels.json
+*.zip
+
+# torch artifacts
+*.pt
+tensorboard_logs/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# NOTE: data/datasets/*.json is intentionally NOT ignored -- those are the
+# actual pre-generated PMO-sweep problem instances the experiments run
+# against (deterministic, seeded), not build artifacts. Keep them tracked.

@@ -1,0 +1,7 @@
+torch>=2.0
+numpy
+pyyaml
+pymoo>=0.6
+scipy
+matplotlib
+ortools>=9.0

@@ -1,0 +1,24 @@
+# Repair scorer training via ranking-loss imitation -- config
+
+data:
+  labels_path: "data/generated/labels.json"   # produced by ig/generate_labels.py
+
+model:
+  hidden_dim: 64
+  num_heads: 4
+  num_layers: 2
+  mlp_dim: 32
+  dropout: 0.1
+
+training:
+  seed: 42
+  learning_rate: 0.0003
+  batch_size: 32
+  n_epochs: 50
+  val_fraction: 0.1
+  device: "auto"
+  log_every: 5
+
+output:
+  results_dir: "results"
+  run_name: "repair"
